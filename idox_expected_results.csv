@@ -1,0 +1,39 @@
+Priority,Records,Expected,Why
+1,B123 B145 B987 B988 C002 C013 C024 C026 C027 C033 E248 F871 G789 H103 H106 H108 ZZ991 ZZ993 ZZ994 ZZ995 ZZ996 ZZ997,Read without error,"22 sample rows with a blank DOB, email or both"
+1,X017,Read without error,Quoted name with a comma
+2,A165 B986 C028 H113,Not High or Medium,Shared birthday only
+2,B003 B008,Not High or Medium,Same first name only
+2,C032 C033,Not High or Medium,"Similar surnames, different people"
+2,E237 ZZ992,Not High or Medium,Shared email only
+2,B123 H103,Not High or Medium,"Different surnames, missing values"
+2,X001 X002,Not High or Medium,Twins
+2,X003 X004,Not High or Medium,"Father and son, same day and month, different century"
+2,D007 D008,Medium,"Possible surname change, never High"
+3,D014 D015,High,Double space
+3,E244 E245,High,Capitals
+3,C020 C021,High,"Same name and DOB, emails differ"
+3,X018 X019,High,Extra spaces and email capitals
+4,A166 A167,High,One letter typo
+4,F871 F872,High,Middle name and initial
+4,C029 E241,Medium,First name and surname swapped
+4,X005 X006,High,Title
+4,X007 X008,High,Mc and Mac
+4,X009 X010,High,Apostrophe
+4,X011 X012,Medium,Nickname
+5,F871 G789,Low,"Name only, DOB missing"
+5,B988 C002,Low,"Name only, DOBs missing"
+5,E248 E249,Low,"Name only, DOB missing"
+7,,Total groups: 10/6/2,"High 5 sample + 5 added, Medium 3 + 3, Low 2. Any extra group is a fail"
+8,X024,Data problem: not a valid,Impossible date
+8,X025,Data problem: not a valid,Other date format
+8,X026,Data problem: future,Future DOB
+8,X027,Data problem: minimum registration age,Under age
+8,X028,Data problem: Email,Broken email
+8,X029,Data problem: columns,Wrong number of columns
+8,X030,Data problem: also used,Repeated ENO
+9,H189 H654,Medium,"Surname extended, DOB one day out"
+9,X020 X021,Medium,Day and month swapped
+9,X022 X023,Medium,Year digits swapped
+10,X013 X014,High,Accents
+10,X015,Read without error,Non Latin letters
+10,X016,Read without error,Garbled encoding

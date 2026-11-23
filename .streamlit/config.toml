@@ -1,0 +1,3 @@
+# Light theme to match the Figma mockups. Staff can still switch in Settings.
+[theme]
+base = "light"

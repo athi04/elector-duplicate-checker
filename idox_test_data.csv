@@ -1,0 +1,171 @@
+Elector export for 01/10/2023
+ENO,Name,DOB,Email
+A134,Abraham Cruz,03/04/1976,sem.mollis.dui@urnaconvalliserat.com
+# This is a comment
+A145,Alden Ballard,18/02/1988,lobortis.quam@lacusvariuset.edu
+# Shared birthday: A165, B986, C028 and H113 are all born 22/01/1978 but have different names. Must NOT be High or Medium.
+A165,Alika Petty,22/01/1978,et.commodo@cursus.com
+# One letter typo (Aurelia and Aurela), same DOB and email. Expect High.
+A166,Aurelia Shepard,17/05/1990,imperdiet@Proindolor.ca
+A167,Aurela Shepard,17/05/1990,imperdiet@Proindolor.ca
+A170,Ava Gill,29/05/1984,mi.enim.condimentum@Curabitursedtortor.ca
+A230,Benedict Joyner,03/06/1993,sed.leo@pharetraut.com
+# Same first name only (Blaine), different DOB and email. Must NOT be High or Medium.
+B003,Blaine Mcmahon,06/03/1990,Fusce.aliquam.enim@egestasligula.org
+B008,Blaine Noble,09/07/1995,nec@pellentesquemassa.com
+B056,Bo Gay,01/03/1974,vitae.erat.Vivamus@arcuNunc.ca
+# Missing values: B123 (Bob Walls) has no DOB, H103 (Robert Balls) has no DOB or email. Different surnames. Must NOT be High or Medium.
+B123,Bob Walls,,penatibus@diam.ca
+B145,Bree Wade,13/09/1964,
+B178,Brody Galloway,16/04/1995,at@aceleifendvitae.ca
+B456,Buffy Stout,13/06/1971,egestas.blandit.Nam@et.org
+B601,Cade Hess,13/06/1968,Fusce.diam.nunc@dis.edu
+B986,Cade Phillips,22/01/1978,amet@amalesuada.com
+B987,Caleb Stephens,,imperdiet.erat.nonummy@eueleifendnec.com
+# McTaggart and Mctaggart, both DOBs missing. Name alone, so Low at most. Expect Low.
+B988,Carolyn McTaggart,,et.malesuada@Nullafacilisis.org
+C002,Carolyn Mctaggart,,Morbi@acurnaUt.org
+C003,Cecilia Tyler,11/08/1971,cursus.et.magna@Donec.org
+C004,Chantale Clements,01/10/1979,semper.Nam.tempor@nisiAenean.org
+C012,Charity Davis,25/08/1980,lacus@Suspendissealiquet.com
+C013,Charles Guerrero,01/02/1999,
+# Same name and DOB, different emails (people change email). Expect High.
+C020,Charles Oliver,11/02/1962,non.enim.Mauris@tortor.com
+C021,Charles Oliver,11/02/1962,Integer@netuset.org
+C022,Colby Mendez,29/06/1976,consequat.nec.mollis@purusDuis.edu
+C023,Colton Moore,06/03/1982,dapibus.quam@eget.ca
+C024,Dana Skinner,31/10/1963,
+C025,Deborah Vaughan,09/12/1975,ligula.Nullam@sed.com
+C026,Demetrius Owens,24/11/1999,
+C027,Dennis Boyer,31/03/1988,
+C028,Fay Buckley,22/01/1978,ornare.lectus@conubianostraper.org
+# First name and surname swapped with E241 (Kim Francis), same DOB. Expect Medium.
+C029,Francis Kim,19/11/1960,fkim@parturient.edu
+C030,Gage Sharpe,03/03/1975,lacinia.orci@dictum.com
+C031,Galena Pollard,16/04/1980,purus.in.molestie@fermentumconvallis.com
+# Grace Wagner and Grace Warren: similar surnames, C033 has no DOB. Must NOT be High or Medium.
+C032,Grace Wagner,16/03/1970,non.nisi.Aenean@lorem.com
+C033,Grace Warren,,lorem.ut.aliquam@tempusscelerisque.com
+D001,Gray Wise,16/06/1960,ullamcorper.magna@uterat.org
+# Same first name, DOB and family email but different surname (D008). Possible name change. Expect Medium, never High.
+D007,Hashim Frye,15/04/1970,et@magnanecquam.ca
+D008,Hashim Shannon,15/04/1970,et@magnanecquam.ca
+D009,Hayfa Reeves,02/04/1972,dictum.eu@in.ca
+D010,Hedwig Ballard,10/08/1969,ultrices@elementumsemvitae.edu
+D011,Howard Clay,09/04/1979,Vivamus@malesuadafames.ca
+D012,Idola Davis,25/02/1985,in.lobortis.tellus@orciquislectus.ca
+D013,Jarrod Richard,08/11/1977,tempor.lorem@Seddiamlorem.com
+# Identical apart from a double space in D015's name. Expect High.
+D014,Jeanette Marks,06/02/1969,eleifend.Cras@massanonante.com
+D015,Jeanette  Marks,06/02/1969,eleifend.Cras@massanonante.com
+E234,Jolene Gibbs,11/03/1993,elementum.dui@gravida.org
+E235,Julie Malone,10/12/1997,Pellentesque@in.org
+E236,Karina Mcgee,16/10/1989,faucibus.orci@magna.edu
+# Same email as ZZ992 but a different person. A shared email alone is never a match.
+E237,Keane Roy,25/08/1997,magna.malesuada.vel@penatibuset.com
+E238,Kelly Bray,18/08/1998,mollis.nec.cursus@tellusPhaselluselit.ca
+E239,Kennedy Good,29/08/1999,ridiculus.mus@sociisnatoquepenatibus.edu
+E240,Kiara England,18/09/1993,hymenaeos@mauris.edu
+E241,Kim Francis,19/11/1960,tempuser123@parturient.edu
+E242,Kristen Atkins,26/10/1999,Nunc.ut@eu.com
+E243,Lacota Thomas,29/01/1997,tincidunt.aliquam.arcu@Quisqueac.com
+# Lacy Johns and LACY JOHNS: differ only in capitals. Expect High.
+E244,Lacy Johns,26/01/1964,vehicula.risus.Nulla@hendrerit.ca
+E245,LACY JOHNS,26/01/1964,vehicula.risus.Nulla@hendrerit.ca
+E246,Lucius Mullins,12/07/1977,auctor.nunc.nulla@lorem.org
+E247,Martina Shields,11/12/1993,eget@Nullatempor.com
+# Same name, E248 has no DOB or email. Name alone, so Low at most. Expect Low.
+E248,McKenzie Wyatt,,
+E249,McKenzie Wyatt,27/10/1963,sit@nibhQuisque.edu
+F866,Megan Hansen,15/09/1982,Suspendisse.sagittis@imperdieteratnonummy.edu
+F867,Mufutau Dyer,01/12/1971,luctus@blanditviverraDonec.ca
+F868,Nicole Shannon,05/06/1969,odio.Phasellus.at@anteipsum.org
+F869,Nola King,29/06/1997,sit@temporeratneque.ca
+F870,Odette Gallagher,08/05/1973,ridiculus@tincidunt.edu
+# Paul J Kennedy and Paul John Kennedy, same DOB: expect High. G789 (Paul Kennedy, no DOB) joins the group at Low.
+F871,Paul J Kennedy,06/02/1962,
+F872,Paul John Kennedy,06/02/1962,pjk@id.gov.uk
+G789,Paul Kennedy,,plantgrower@est.org
+G780,Phillip Graham,19/02/1962,ac.facilisis@scelerisque.com
+G781,Plato Perry,12/11/1971,vitae@vehiculaPellentesquetincidunt.org
+H101,Quamar Mendoza,12/11/1977,sit@erat.com
+H102,Quyn Little,19/07/1970,ligula.consectetuer@lobortis.com
+H103,Robert Balls,,
+H104,Robert Nash,16/01/1964,habitant.morbi.tristique@scelerisquelorem.com
+H105,Ronan Heath,20/02/1980,erat.vel.pede@luctusetultrices.com
+H106,Ryder Willis,,ut.mi@ornarefacilisiseget.ca
+H107,Sade Garza,02/03/1988,nec.urna.et@interdumfeugiat.com
+H108,Serina Mckay,,elit.Etiam@Sednunc.edu
+H109,Shaine Weeks,05/10/1993,laoreet@necanteMaecenas.org
+H110,Simone Mullen,23/04/1971,lacus.Aliquam.rutrum@nisiMaurisnulla.ca
+H111,Susan Weaver,24/11/1969,mauris.aliquam.eu@nondapibusrutrum.org
+H112,Taylor Lyons,10/11/1992,elementum@malesuadafames.org
+H113,Taylor Whitaker,22/01/1978,ut@lectus.edu
+H144,Teagan Mayer,16/09/1972,eu@nequeetnunc.com
+# Uta Pittman and Uta Pittman-Smith (H654): surname extended, DOB one day out. Expect Medium.
+H189,Uta Pittman,11/03/1969,sodales.nisi.magna@ornare.edu
+H654,Uta Pittman-Smith,12/03/1969,sodales.nisi.magna@ornare.edu
+ZZ989,Vaughan Dejesus,27/01/1981,aliquet.magna.a@atpedeCras.edu
+ZZ990,Vernon Knight,04/03/1960,mollis.dui.in@magnaseddui.org
+ZZ991,Veronica Black,05/01/1985,
+ZZ992,Virginia Shepard,03/09/1961,magna.malesuada.vel@penatibuset.com
+ZZ993,Vladimir Sullivan,,adipiscing.non@augueeu.org
+ZZ994,Wayne Ewing,,molestie@lacus.com
+ZZ995,Whitney Mason,,
+ZZ996,Xander Dyer,12/07/1967,
+ZZ997,Xavier Gilmore,20/11/1967,
+ZZ998,Xenos Reeves,29/09/1979,posuere@Donectemporest.com
+ZZ999,Yolanda Myers,02/12/1993,tempus.non.lacinia@ornarelectus.org
+
+# ---------- Part 2: rows added for problems the sample does not show ----------
+# Twins: same surname, DOB and family email, different first names. Must NOT be High or Medium.
+X001,James Carter,12/05/2001,carter.family@mail.com
+X002,Jacob Carter,12/05/2001,carter.family@mail.com
+# Father and son: same name and family email, born on the same day and month in 1960 and 2006. Must NOT be High or Medium, and must not count as year digits swapped (different century).
+X003,David Okafor,15/05/1960,okafor.family@mail.com
+X004,David Okafor,15/05/2006,okafor.family@mail.com
+# Title: Dr is ignored. Same DOB and email. Expect High.
+X005,Dr Priya Shah,22/10/1985,priya.shah@nhs.net
+X006,Priya Shah,22/10/1985,priya.shah@nhs.net
+# Mc and Mac spellings, same DOB and email. Expect High.
+X007,Fiona MacDonald,07/04/1979,fiona.m@mail.com
+X008,Fiona McDonald,07/04/1979,fiona.m@mail.com
+# Apostrophe: O'Brien and OBrien, same DOB and email. Expect High.
+X009,Sean O'Brien,19/12/1990,sobrien@mail.com
+X010,Sean OBrien,19/12/1990,sobrien@mail.com
+# Nickname: Bill and William, same DOB and email. Expect Medium (assumption Q10).
+X011,William Hughes,05/05/1955,w.hughes@mail.com
+X012,Bill Hughes,05/05/1955,w.hughes@mail.com
+# Accents: Zoë Lefèvre and Zoe Lefevre, same DOB and email. Expect High.
+X013,Zoë Lefèvre,11/11/1992,zoe.l@mail.com
+X014,Zoe Lefevre,11/11/1992,zoe.l@mail.com
+# Non Latin letters: must be read without error.
+X015,Дмитрий Иванов,08/03/1987,d.ivanov@mail.com
+# Characters garbled by the wrong encoding (José saved badly): must be read without error.
+X016,JosÃ© Garcia,25/07/1977,jgarcia@mail.com
+# Quoted name containing a comma: must be read as 4 columns, name Lee, Anna.
+X017,"Lee, Anna",14/02/1983,anna.lee@mail.com
+# Extra spaces around values and an email in capitals: same person. Expect High.
+X018,  Mark   Bennett , 30/01/1970 , mbennett@mail.com
+X019,Mark Bennett,30/01/1970,MBennett@Mail.com
+# Day and month swapped (04/07 and 07/04), same name and email. Expect Medium.
+X020,Grace Nolan,04/07/1988,gnolan@mail.com
+X021,Grace Nolan,07/04/1988,gnolan@mail.com
+# Year digits swapped (1969 and 1996), same name and email. Expect Medium.
+X022,Peter Lowe,15/05/1969,plowe@mail.com
+X023,Peter Lowe,15/05/1996,plowe@mail.com
+# Impossible date (31 February): reported as a data problem, not guessed.
+X024,Laura Grant,31/02/1990,lgrant@mail.com
+# Other date format (YYYY-MM-DD): reported as a data problem, not guessed.
+X025,Omar Haddad,1984-06-17,ohaddad@mail.com
+# Date of birth in the future: reported as a data problem.
+X026,Chloe Price,12/08/2099,cprice@mail.com
+# Younger than the minimum registration age (assumption Q13): reported as a data problem.
+X027,Ella Ward,03/03/2016,eward@mail.com
+# Broken email (no .com): reported as a data problem.
+X028,Ryan Moss,09/09/1991,ryan.moss@mail
+# Wrong number of columns (email missing entirely): reported as a data problem.
+X029,Kieran Dale,04/04/1984
+# Repeated ENO: two different people share X030. Reported as a data problem, not matched.
+X030,Hannah Cole,18/10/1993,hcole@mail.com
+X030,Marcus Bell,02/11/1968,mbell@mail.com

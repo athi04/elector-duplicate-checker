@@ -6,7 +6,8 @@ Builds the Challenge 1 test files:
 
 Run with:  python build_test_data.py
 
-The expected results below are written by hand from the rules in my write up.
+The expected results below were written with Claude from the rules in my
+write up, then checked by me case by case.
 They are never worked out by running matching.py, otherwise the program would
 just be checked against itself. check_test_data.py does the comparison.
 """

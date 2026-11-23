@@ -34,7 +34,7 @@ python build_test_data.py
 python check_test_data.py
 ```
 
-`build_test_data.py` writes `idox_test_data.csv` (the 100 sample rows, unchanged, with a comment on each case, plus 31 added X rows) and `idox_expected_results.csv`. The expected results are written by hand from the rules in my write up, not taken from the program. `check_test_data.py` runs the prototype on the test file and marks each of the 38 expected results PASS or FAIL.
+`build_test_data.py` writes `idox_test_data.csv` (the 100 sample rows, unchanged, with a comment on each case, plus 31 added X rows) and `idox_expected_results.csv`. The expected results were written with Claude from the rules in my write up and checked by me case by case. They are not taken from the program. `check_test_data.py` runs the prototype on the test file and marks each of the 38 expected results PASS or FAIL.
 
 ## Files
 

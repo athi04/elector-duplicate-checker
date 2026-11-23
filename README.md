@@ -2,7 +2,11 @@
 
 A working prototype of the review screens from my Idox QA Engineer pre interview test. It reads an electoral register export, finds possible duplicate electors with simple rules, and lets staff review each group. Nothing is ever deleted: decisions are logged and can be exported.
 
-## Run it
+**Try it online:** https://elector-duplicate-checker.streamlit.app
+
+(If it has been asleep, click the wake up button and give it about 30 seconds.)
+
+## Run it locally
 
 ```
 git clone https://github.com/athi04/elector-duplicate-checker.git
